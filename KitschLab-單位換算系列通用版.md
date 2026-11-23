@@ -1,9 +1,9 @@
-# 重量換算 隱私權條款
+# KitschLab 應用程式 隱私權條款
 
-感謝您使用「重量換算」（套件名稱：`com.kitschwin.weighttrans`，以下簡稱「本應用程式」），本應用程式由 KitschLab（聯絡信箱：kitschlab.dev@gmail.com）開發與維護。為了讓您安心使用各項功能，特此說明本應用程式的隱私權保護政策：
+感謝您使用由 **KitschLab**（聯絡信箱：kitschlab.dev@gmail.com）開發與維護之「單位換算系列」Android 應用程式（包含但不限於：重量換算 `com.kitschwin.weighttrans`、面積換算 `com.kitschwin.areatranscompose`、容積換算 `com.kitschwin.volumetranscompose`、長度換算 `com.kitschwin.lengthtranscompose`，以下統稱「本應用程式」）。為了讓您安心使用各項功能，特此說明本應用程式的隱私權保護政策：
 
 ### 一、資料蒐集與使用
-1. **本應用程式無需註冊或登入即可使用所有重量換算功能**，開發者不會主動蒐集、儲存或上傳您的姓名、電話、電子郵件或其他個人身分識別資料。
+1. **本應用程式無需註冊或登入即可使用所有換算功能**，開發者不會主動蒐集、儲存或上傳您的姓名、電話、電子郵件或其他個人身分識別資料。
 2. 您在應用程式內輸入的數值與常用單位設定僅保留於您的裝置本機，不會傳送至開發者伺服器。
 
 ### 二、第三方廣告服務（Google AdMob）
