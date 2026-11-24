@@ -19,3 +19,27 @@
 
 ### 五、政策修訂與聯絡方式
 本隱私權條款可能因應法令或服務調整而更新，並於本頁面公布最新內容。若您對本條款有任何疑問，歡迎來信至：kitschlab.dev@gmail.com
+
+---
+
+# Privacy Policy (English)
+
+Thank you for using the "Unit Converter Series" Android applications developed and maintained by **KitschLab** (Contact Email: kitschlab.dev@gmail.com), including but not limited to: Weight Converter (`com.kitschwin.weighttrans`), Area Converter (`com.kitschwin.areatranscompose`), Volume Converter (`com.kitschwin.volumetranscompose`), and Length Converter (`com.kitschwin.lengthtranscompose`) (collectively referred to as "the App").
+
+### 1. Data Collection and Use
+1. **No registration or login is required** to use any conversion features of the App. The developer does not actively collect, store, or upload your name, phone number, email address, or other personally identifiable information.
+2. Values you enter and your preferred unit settings are stored locally on your device only and are never transmitted to developer servers.
+
+### 2. Third-Party Advertising Services (Google AdMob)
+The App uses **Google AdMob** to display advertisements. Google and its partners may use device identifiers (such as the Android Advertising ID), approximate location information, and app interaction/diagnostic data to deliver, personalize, and measure ad performance.
+* For more information on how Google handles data, please refer to Google's Privacy Policy: https://policies.google.com/privacy
+* You can reset or delete your Advertising ID or opt out of personalized advertising at any time in your Android device under **Settings > Google > Ads**.
+
+### 3. Data Sharing and Security
+The developer does not sell, trade, or rent any user data to third parties. Except for the third-party advertising SDK mentioned above operating under its own privacy policy, the App does not share data with other third parties.
+
+### 4. Children's Privacy
+The App is not directed toward children under the age of 13, and we do not knowingly collect personal information from children.
+
+### 5. Changes and Contact
+This Privacy Policy may be updated from time to time, and the latest version will be posted on this page. If you have any questions, please contact us at: kitschlab.dev@gmail.com
